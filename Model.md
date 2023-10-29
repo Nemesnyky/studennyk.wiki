@@ -67,7 +67,7 @@ class User {
 
 #
 
-# Repository
+## Repository
 
 `IRepository` interface might be extended with the following methods once permissions are in place:
 
